@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "text": "A mysterious old castle stood hidden beyond a dark forest.",
+    "emoji": "🏰",
+    "image": "./castle/forgotten-castle.png"
+  },
+  {
+    "id": 2,
+    "text": "The villagers believed nobody had entered the castle for years.",
+    "emoji": "🏘️",
+    "image": "./castle/old-village.png"
+  },
+  {
+    "id": 3,
+    "text": "Many strange stories were told about the forgotten castle.",
+    "emoji": "📖",
+    "image": "./castle/castle-stories.png"
+  },
+  {
+    "id": 4,
+    "text": "A brave young explorer heard about the mysterious place.",
+    "emoji": "🧭",
+    "image": "./castle/young-explorer.png"
+  },
+  {
+    "id": 5,
+    "text": "The explorer decided to discover the truth about the castle.",
+    "emoji": "✨",
+    "image": "./castle/explorer-planning.png"
+  },
+  {
+    "id": 6,
+    "text": "He packed his bag and started his journey through the forest.",
+    "emoji": "🎒",
+    "image": "./castle/explorer-journey.png"
+  },
+  {
+    "id": 7,
+    "text": "The forest became darker as he walked deeper inside.",
+    "emoji": "🌲",
+    "image": "./castle/dark-forest.png"
+  },
+  {
+    "id": 8,
+    "text": "After a long walk he finally saw the castle gates.",
+    "emoji": "🚪",
+    "image": "./castle/castle-gates.png"
+  },
+  {
+    "id": 9,
+    "text": "The huge castle walls were covered with plants and moss.",
+    "emoji": "🌿",
+    "image": "./castle/castle-walls.png"
+  },
+  {
+    "id": 10,
+    "text": "The explorer slowly opened the ancient castle door.",
+    "emoji": "🔑",
+    "image": "./castle/castle-door.png"
+  },
+  {
+    "id": 11,
+    "text": "Inside the castle everything was covered with dust.",
+    "emoji": "🏰",
+    "image": "./castle/castle-inside.png"
+  },
+  {
+    "id": 12,
+    "text": "The explorer found old paintings on the walls.",
+    "emoji": "🖼️",
+    "image": "./castle/castle-paintings.png"
+  },
+  {
+    "id": 13,
+    "text": "He discovered a secret room behind a hidden door.",
+    "emoji": "🚪",
+    "image": "./castle/secret-room.png"
+  },
+  {
+    "id": 14,
+    "text": "The room contained ancient books and treasures.",
+    "emoji": "📚",
+    "image": "./castle/ancient-treasures.png"
+  },
+  {
+    "id": 15,
+    "text": "The explorer carefully read the mysterious books.",
+    "emoji": "📖",
+    "image": "./castle/reading-books.png"
+  },
+  {
+    "id": 16,
+    "text": "The books revealed the history of the forgotten castle.",
+    "emoji": "💡",
+    "image": "./castle/castle-history.png"
+  },
+  {
+    "id": 17,
+    "text": "The castle once belonged to a kind royal family.",
+    "emoji": "👑",
+    "image": "./castle/royal-family.png"
+  },
+  {
+    "id": 18,
+    "text": "The royal family left the castle many years ago.",
+    "emoji": "🌅",
+    "image": "./castle/abandoned-castle.png"
+  },
+  {
+    "id": 19,
+    "text": "The explorer found a magical garden behind the castle.",
+    "emoji": "🌺",
+    "image": "./castle/castle-garden.png"
+  },
+  {
+    "id": 20,
+    "text": "The garden was still beautiful after many years.",
+    "emoji": "🌸",
+    "image": "./castle/beautiful-garden.png"
+  },
+  {
+    "id": 21,
+    "text": "The explorer decided to protect the forgotten castle.",
+    "emoji": "🛡️",
+    "image": "./castle/protecting-castle.png"
+  },
+  {
+    "id": 22,
+    "text": "He returned to the village and shared his discovery.",
+    "emoji": "🏘️",
+    "image": "./castle/return-village.png"
+  },
+  {
+    "id": 23,
+    "text": "The villagers were amazed by the castle story.",
+    "emoji": "😲",
+    "image": "./castle/villagers-surprised.png"
+  },
+  {
+    "id": 24,
+    "text": "Everyone helped restore the old castle.",
+    "emoji": "🤝",
+    "image": "./castle/castle-restoration.png"
+  },
+  {
+    "id": 25,
+    "text": "The forgotten castle became beautiful again.",
+    "emoji": "✨",
+    "image": "./castle/restored-castle.png"
+  },
+  {
+    "id": 26,
+    "text": "People visited the castle to learn its history.",
+    "emoji": "👥",
+    "image": "./castle/castle-visitors.png"
+  },
+  {
+    "id": 27,
+    "text": "The explorer felt proud of his amazing discovery.",
+    "emoji": "😊",
+    "image": "./castle/happy-explorer.png"
+  },
+  {
+    "id": 28,
+    "text": "The castle was no longer forgotten by everyone.",
+    "emoji": "🏰",
+    "image": "./castle/famous-castle.png"
+  },
+  {
+    "id": 29,
+    "text": "The story of the castle was remembered forever.",
+    "emoji": "⭐",
+    "image": "./castle/castle-legend.png"
+  },
+  {
+    "id": 30,
+    "text": "The story teaches us that curiosity brings wonderful discoveries.",
+    "emoji": "🌟",
+    "image": "./castle/moral-ending.png"
+  }
+]

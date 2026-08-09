@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "title": "The Mystery of the Missing Fruits",
+    "emoji": "🍎",
+    "file": "missing-fruits.json"
+  },
+  {
+    "id": 2,
+    "title": "The Lion and the Mouse",
+    "emoji": "🦁",
+    "file": "lion-and-mouse.json"
+  },
+  {
+    "id": 3,
+    "title": "The Tortoise and the Hare",
+    "emoji": "🐢",
+    "file": "tortoise-hare.json"
+  },
+  {
+    "id": 4,
+    "title": "The Fox and the Grapes",
+    "emoji": "🦊",
+    "file": "fox-and-grapes.json"
+  },
+  {
+    "id": 5,
+    "title": "The Boy Who Cried Wolf",
+    "emoji": "🐺",
+    "file": "boy-cried-wolf.json"
+  },
+  {
+    "id": 6,
+    "title": "The Clever Elephant",
+    "emoji": "🐘",
+    "file": "clever-elephant.json"
+  },
+  {
+    "id": 7,
+    "title": "The Forgotten Castle",
+    "emoji": "🏰",
+    "file": "forgotten-castle.json"
+  },
+  {
+    "id": 8,
+    "title": "The Magical Crystal",
+    "emoji": "💎",
+    "file": "magical-crystal.json"
+  }
+]
