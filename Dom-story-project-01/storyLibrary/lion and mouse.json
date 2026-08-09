@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "text": "A mighty lion was sleeping peacefully in the forest.",
+    "emoji": "😴",
+    "image": "./lionAndMouse/lion-sleeping.png"
+  },
+  {
+    "id": 2,
+    "text": "A tiny mouse happily ran across the lion's body.",
+    "emoji": "🐭",
+    "image": "./lionAndMouse/mouse-running.png"
+  },
+  {
+    "id": 3,
+    "text": "The lion suddenly woke up with a loud roar.",
+    "emoji": "🦁",
+    "image": "./lionAndMouse/lion-awake.png"
+  },
+  {
+    "id": 4,
+    "text": "The frightened mouse begged the lion for mercy.",
+    "emoji": "🥺",
+    "image": "./lionAndMouse/mouse-begging.png"
+  },
+  {
+    "id": 5,
+    "text": "The mouse promised to help the lion one day.",
+    "emoji": "🤝",
+    "image": "./lionAndMouse/mouse-promise.png"
+  },
+  {
+    "id": 6,
+    "text": "The lion laughed at the tiny mouse.",
+    "emoji": "😂",
+    "image": "./lionAndMouse/lion-laughing.png"
+  },
+  {
+    "id": 7,
+    "text": "The kind lion decided to let the mouse go.",
+    "emoji": "❤️",
+    "image": "./lionAndMouse/lion-kind.png"
+  },
+  {
+    "id": 8,
+    "text": "The mouse thanked the lion and ran away.",
+    "emoji": "😊",
+    "image": "./lionAndMouse/mouse-thanks.png"
+  },
+  {
+    "id": 9,
+    "text": "Many days later hunters entered the forest.",
+    "emoji": "🏹",
+    "image": "./lionAndMouse/hunters.png"
+  },
+  {
+    "id": 10,
+    "text": "The hunters placed a strong net in the forest.",
+    "emoji": "🪤",
+    "image": "./lionAndMouse/forest-net.png"
+  },
+  {
+    "id": 11,
+    "text": "The lion accidentally walked into the trap.",
+    "emoji": "😨",
+    "image": "./lionAndMouse/lion-trapped.png"
+  },
+  {
+    "id": 12,
+    "text": "The lion tried hard to escape.",
+    "emoji": "💪",
+    "image": "./lionAndMouse/lion-struggle.png"
+  },
+  {
+    "id": 13,
+    "text": "The net became tighter with every movement.",
+    "emoji": "🕸️",
+    "image": "./lionAndMouse/tight-net.png"
+  },
+  {
+    "id": 14,
+    "text": "The lion roared loudly for help.",
+    "emoji": "📢",
+    "image": "./lionAndMouse/lion-roaring.png"
+  },
+  {
+    "id": 15,
+    "text": "The tiny mouse heard the lion's roar.",
+    "emoji": "👂",
+    "image": "./lionAndMouse/mouse-hearing.png"
+  },
+  {
+    "id": 16,
+    "text": "The mouse quickly rushed toward the sound.",
+    "emoji": "🏃",
+    "image": "./lionAndMouse/mouse-running-fast.png"
+  },
+  {
+    "id": 17,
+    "text": "The mouse found the lion trapped in the net.",
+    "emoji": "😲",
+    "image": "./lionAndMouse/mouse-finds-lion.png"
+  },
+  {
+    "id": 18,
+    "text": "The mouse immediately started biting the ropes.",
+    "emoji": "🦷",
+    "image": "./lionAndMouse/mouse-biting.png"
+  },
+  {
+    "id": 19,
+    "text": "Slowly the ropes began to break.",
+    "emoji": "✂️",
+    "image": "./lionAndMouse/rope-breaking.png"
+  },
+  {
+    "id": 20,
+    "text": "The lion patiently waited with hope.",
+    "emoji": "🙏",
+    "image": "./lionAndMouse/lion-waiting.png"
+  },
+  {
+    "id": 21,
+    "text": "More ropes snapped one after another.",
+    "emoji": "💥",
+    "image": "./lionAndMouse/ropes-breaking.png"
+  },
+  {
+    "id": 22,
+    "text": "The net became weaker and weaker.",
+    "emoji": "🪢",
+    "image": "./lionAndMouse/weak-net.png"
+  },
+  {
+    "id": 23,
+    "text": "Finally the lion escaped from the trap.",
+    "emoji": "🎉",
+    "image": "./lionAndMouse/lion-free.png"
+  },
+  {
+    "id": 24,
+    "text": "The lion smiled at the brave little mouse.",
+    "emoji": "😊",
+    "image": "./lionAndMouse/lion-smile.png"
+  },
+  {
+    "id": 25,
+    "text": "The mouse was happy to keep its promise.",
+    "emoji": "🤗",
+    "image": "./lionAndMouse/mouse-happy.png"
+  },
+  {
+    "id": 26,
+    "text": "The lion thanked the mouse with respect.",
+    "emoji": "🙏",
+    "image": "./lionAndMouse/lion-thanks.png"
+  },
+  {
+    "id": 27,
+    "text": "The forest animals watched with surprise.",
+    "emoji": "🐒",
+    "image": "./lionAndMouse/forest-animals.png"
+  },
+  {
+    "id": 28,
+    "text": "Everyone cheered for the tiny hero.",
+    "emoji": "👏",
+    "image": "./lionAndMouse/animals-cheering.png"
+  },
+  {
+    "id": 29,
+    "text": "The lion and the mouse became close friends.",
+    "emoji": "🤝",
+    "image": "./lionAndMouse/lion-mouse-friends.png"
+  },
+  {
+    "id": 30,
+    "text": "They spent many days exploring the forest together.",
+    "emoji": "🌳",
+    "image": "./lionAndMouse/forest-walk.png"
+  },
+  {
+    "id": 31,
+    "text": "The lion protected all the small animals.",
+    "emoji": "🛡️",
+    "image": "./lionAndMouse/lion-protecting.png"
+  },
+  {
+    "id": 32,
+    "text": "The mouse helped anyone who needed support.",
+    "emoji": "❤️",
+    "image": "./lionAndMouse/mouse-helping.png"
+  },
+  {
+    "id": 33,
+    "text": "Their friendship inspired the whole forest.",
+    "emoji": "🌟",
+    "image": "./lionAndMouse/friendship.png"
+  },
+  {
+    "id": 34,
+    "text": "The hunters never returned again.",
+    "emoji": "🚶",
+    "image": "./lionAndMouse/hunters-leaving.png"
+  },
+  {
+    "id": 35,
+    "text": "Peace returned to the beautiful forest.",
+    "emoji": "🍃",
+    "image": "./lionAndMouse/peaceful-forest.png"
+  },
+  {
+    "id": 36,
+    "text": "Every animal respected the brave little mouse.",
+    "emoji": "🐭",
+    "image": "./lionAndMouse/hero-mouse.png"
+  },
+  {
+    "id": 37,
+    "text": "The lion learned never to judge anyone by size.",
+    "emoji": "💡",
+    "image": "./lionAndMouse/lion-thinking.png"
+  },
+  {
+    "id": 38,
+    "text": "The mouse proved that kindness is powerful.",
+    "emoji": "✨",
+    "image": "./lionAndMouse/kindness.png"
+  },
+  {
+    "id": 39,
+    "text": "Their friendship became a famous forest story.",
+    "emoji": "📖",
+    "image": "./lionAndMouse/forest-story.png"
+  },
+  {
+    "id": 40,
+    "text": "True friendship can overcome every challenge.",
+    "emoji": "🌈",
+    "image": "./lionAndMouse/happy-ending.png"
+  }
+]

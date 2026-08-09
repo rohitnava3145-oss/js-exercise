@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "text": "A small village was surrounded by beautiful mountains.",
+    "emoji": "🏔️",
+    "image": "./crystal/mountain-village.png"
+  },
+  {
+    "id": 2,
+    "text": "The villagers lived happily with each other.",
+    "emoji": "😊",
+    "image": "./crystal/happy-village.png"
+  },
+  {
+    "id": 3,
+    "text": "One day a young girl found an ancient map.",
+    "emoji": "🗺️",
+    "image": "./crystal/ancient-map.png"
+  },
+  {
+    "id": 4,
+    "text": "The map showed the location of a magical crystal.",
+    "emoji": "💎",
+    "image": "./crystal/crystal-map.png"
+  },
+  {
+    "id": 5,
+    "text": "The crystal was hidden deep inside a mysterious cave.",
+    "emoji": "🪨",
+    "image": "./crystal/mysterious-cave.png"
+  },
+  {
+    "id": 6,
+    "text": "The girl decided to search for the magical crystal.",
+    "emoji": "✨",
+    "image": "./crystal/girl-adventure.png"
+  },
+  {
+    "id": 7,
+    "text": "She packed her bag and started her journey.",
+    "emoji": "🎒",
+    "image": "./crystal/girl-journey.png"
+  },
+  {
+    "id": 8,
+    "text": "She walked through forests and crossed rivers.",
+    "emoji": "🌲",
+    "image": "./crystal/forest-river.png"
+  },
+  {
+    "id": 9,
+    "text": "The journey became difficult but she continued forward.",
+    "emoji": "💪",
+    "image": "./crystal/hard-journey.png"
+  },
+  {
+    "id": 10,
+    "text": "She finally reached the entrance of the cave.",
+    "emoji": "🪨",
+    "image": "./crystal/cave-entrance.png"
+  },
+  {
+    "id": 11,
+    "text": "The dark cave was filled with mysterious sounds.",
+    "emoji": "😨",
+    "image": "./crystal/dark-cave.png"
+  },
+  {
+    "id": 12,
+    "text": "The girl used a torch to explore the cave.",
+    "emoji": "🔦",
+    "image": "./crystal/exploring-cave.png"
+  },
+  {
+    "id": 13,
+    "text": "She discovered old symbols on the cave walls.",
+    "emoji": "🪨",
+    "image": "./crystal/cave-symbols.png"
+  },
+  {
+    "id": 14,
+    "text": "The symbols guided her towards the crystal.",
+    "emoji": "🌟",
+    "image": "./crystal/crystal-path.png"
+  },
+  {
+    "id": 15,
+    "text": "She reached a hidden room inside the cave.",
+    "emoji": "🚪",
+    "image": "./crystal/hidden-room.png"
+  },
+  {
+    "id": 16,
+    "text": "A bright magical crystal was glowing in the room.",
+    "emoji": "💎",
+    "image": "./crystal/glowing-crystal.png"
+  },
+  {
+    "id": 17,
+    "text": "The girl carefully picked up the magical crystal.",
+    "emoji": "✨",
+    "image": "./crystal/holding-crystal.png"
+  },
+  {
+    "id": 18,
+    "text": "The crystal filled the cave with beautiful light.",
+    "emoji": "🌈",
+    "image": "./crystal/crystal-light.png"
+  },
+  {
+    "id": 19,
+    "text": "A magical voice appeared from the crystal.",
+    "emoji": "🔮",
+    "image": "./crystal/magic-voice.png"
+  },
+  {
+    "id": 20,
+    "text": "The voice told her to use the power wisely.",
+    "emoji": "📖",
+    "image": "./crystal/crystal-message.png"
+  },
+  {
+    "id": 21,
+    "text": "The girl returned to her village with the crystal.",
+    "emoji": "🏡",
+    "image": "./crystal/return-village.png"
+  },
+  {
+    "id": 22,
+    "text": "The villagers were amazed by the magical discovery.",
+    "emoji": "😲",
+    "image": "./crystal/villagers-amazed.png"
+  },
+  {
+    "id": 23,
+    "text": "The girl used the crystal to help everyone.",
+    "emoji": "❤️",
+    "image": "./crystal/helping-village.png"
+  },
+  {
+    "id": 24,
+    "text": "The crystal brought happiness and peace to the village.",
+    "emoji": "☮️",
+    "image": "./crystal/peaceful-village.png"
+  },
+  {
+    "id": 25,
+    "text": "Everyone thanked the girl for her kindness.",
+    "emoji": "🙏",
+    "image": "./crystal/villagers-thanking.png"
+  },
+  {
+    "id": 26,
+    "text": "The girl protected the crystal for many years.",
+    "emoji": "🛡️",
+    "image": "./crystal/protecting-crystal.png"
+  },
+  {
+    "id": 27,
+    "text": "The magical crystal became a legend in the village.",
+    "emoji": "⭐",
+    "image": "./crystal/crystal-legend.png"
+  },
+  {
+    "id": 28,
+    "text": "People remembered the girl's brave adventure forever.",
+    "emoji": "📚",
+    "image": "./crystal/remembered-story.png"
+  },
+  {
+    "id": 29,
+    "text": "The village remained happy because of kindness and courage.",
+    "emoji": "🌟",
+    "image": "./crystal/happy-ending.png"
+  },
+  {
+    "id": 30,
+    "text": "The story teaches us that true power comes from helping others.",
+    "emoji": "🏆",
+    "image": "./crystal/moral-ending.png"
+  }
+]

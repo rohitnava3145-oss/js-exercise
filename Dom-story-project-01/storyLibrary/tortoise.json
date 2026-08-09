@@ -1,0 +1,116 @@
+[
+  {
+    "id": 1,
+    "text": "In a beautiful forest there lived a proud and fast hare.",
+    "emoji": "🐇",
+    "image": "./tortoise/hare-forest.png"
+  },
+  {
+    "id": 2,
+    "text": "The hare was famous because he could run faster than all animals.",
+    "emoji": "⚡",
+    "image": "./tortoise/fast-hare.png"
+  },
+  {
+    "id": 3,
+    "text": "Near the forest lived a slow but hardworking tortoise.",
+    "emoji": "🐢",
+    "image": "./tortoise/tortoise-home.png"
+  },
+  {
+    "id": 4,
+    "text": "The hare always made fun of the tortoise for being slow.",
+    "emoji": "😂",
+    "image": "./tortoise/hare-teasing.png"
+  },
+  {
+    "id": 5,
+    "text": "The tortoise stayed calm and ignored the hare's jokes.",
+    "emoji": "😊",
+    "image": "./tortoise/calm-tortoise.png"
+  },
+  {
+    "id": 6,
+    "text": "One day the tortoise challenged the hare to a race.",
+    "emoji": "🏁",
+    "image": "./tortoise/race-challenge.png"
+  },
+  {
+    "id": 7,
+    "text": "All the forest animals came together to watch the race.",
+    "emoji": "🦊",
+    "image": "./tortoise/animals-watching.png"
+  },
+  {
+    "id": 8,
+    "text": "The race started and the hare quickly ran far ahead.",
+    "emoji": "💨",
+    "image": "./tortoise/hare-running.png"
+  },
+  {
+    "id": 9,
+    "text": "The tortoise continued walking slowly without giving up.",
+    "emoji": "🚶",
+    "image": "./tortoise/tortoise-walking.png"
+  },
+  {
+    "id": 10,
+    "text": "The hare looked back and saw the tortoise far behind.",
+    "emoji": "👀",
+    "image": "./tortoise/hare-looking-back.png"
+  },
+  {
+    "id": 11,
+    "text": "The hare decided to take a rest under a big tree.",
+    "emoji": "🌳",
+    "image": "./tortoise/hare-resting.png"
+  },
+  {
+    "id": 12,
+    "text": "Soon the hare fell asleep because he was overconfident.",
+    "emoji": "😴",
+    "image": "./tortoise/hare-sleeping.png"
+  },
+  {
+    "id": 13,
+    "text": "The tortoise slowly passed the sleeping hare.",
+    "emoji": "🐢",
+    "image": "./tortoise/tortoise-passing.png"
+  },
+  {
+    "id": 14,
+    "text": "The tortoise kept moving towards the finish line.",
+    "emoji": "⭐",
+    "image": "./tortoise/tortoise-finish.png"
+  },
+  {
+    "id": 15,
+    "text": "The hare woke up and quickly ran towards the finish line.",
+    "emoji": "😱",
+    "image": "./tortoise/hare-awake.png"
+  },
+  {
+    "id": 16,
+    "text": "But the tortoise reached the finish line first and won the race.",
+    "emoji": "🏆",
+    "image": "./tortoise/tortoise-winner.png"
+  },
+  {
+    "id": 17,
+    "text": "The hare felt sorry for underestimating the tortoise.",
+    "emoji": "🙏",
+    "image": "./tortoise/hare-sorry.png"
+  },
+  {
+    "id": 18,
+    "text": "All the animals celebrated the tortoise's victory.",
+    "emoji": "🎉",
+    "image": "./tortoise/forest-celebration.png"
+  },
+  {
+    "id": 19,
+    "text": "The tortoise taught everyone that patience and effort bring success.",
+    "emoji": "🌟",
+    "image": "./tortoise/moral-story.png"
+  }
+]
