@@ -51,7 +51,7 @@ function createStoryContainer(){
  backText.textContent = "< Back";
  backText.style.cursor = "pointer";
  backText.addEventListener("click",()=>{
-   window.location.href = "index.html";
+   window.location.href = "story.html";
  })
  const storyHeading = document.createElement("h1");
  storyHeading.className = "story-head";
